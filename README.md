@@ -59,3 +59,4 @@ Script de extracción de precios de títulos públicos argentinos desde la web d
 
 - **Email:** [leo.farran89@gmail.com](mailto:leo.farran89@gmail.com)
 - **GitHub:** [@Leo-Farran](https://github.com/Leo-Farran)
+- **LinkedIn:** [Leonardo Cesar Farran](https://www.linkedin.com/in/leonardo-cesar-farran).
